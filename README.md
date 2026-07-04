@@ -103,5 +103,5 @@ make download   # flash to the board over serial (set PROGRAMMING_PORT in the Ma
 - Developers:
     - Konstantinos Tsekouras
     - Aikaterini Gyrakaki
-- Available videos of the system are under ```\vids`` directory.
+- Available videos of the system are under ```\vids``` directory.
 - This project was developed for the Computer Science Department class [HY428 Embedded Systems Lab](https://www.csd.uoc.gr/~hy428/assignments.html)
